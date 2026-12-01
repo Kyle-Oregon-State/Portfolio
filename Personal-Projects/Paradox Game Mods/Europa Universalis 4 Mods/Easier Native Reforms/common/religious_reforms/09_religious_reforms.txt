@@ -1,0 +1,59 @@
+
+# ROOT = country picking the idea
+# groups set to colonial=yes will be higher prioritized by the AI when spending power
+
+nahuatl_reforms = {
+	trigger = {
+		religion = nahuatl
+	}	
+
+	can_buy_idea = {
+		vassal = 2
+		is_at_war = no
+		NOT = { num_of_rebel_controlled_provinces = 1 }
+		stability = 1
+		NOT = { doom = 50 }
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+inti_reforms = {
+	trigger = {
+		religion = inti
+	}	
+
+	can_buy_idea = {
+		is_at_war = no
+		NOT = { num_of_rebel_controlled_provinces = 1 }
+		stability = 1
+		authority = 100
+		num_of_cities = 7
+	}
+
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+mesoamerican_reforms = {
+	trigger = {
+		religion = mesoamerican_religion
+	}	
+
+	can_buy_idea = {
+		is_at_war = no
+		NOT = { num_of_rebel_controlled_provinces = 1 }
+		stability = 1
+		num_of_cities = 10
+		NOT = { overextension_percentage = 0.01 }
+	}
+
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+

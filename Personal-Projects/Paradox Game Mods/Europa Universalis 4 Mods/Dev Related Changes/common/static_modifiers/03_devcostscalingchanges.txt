@@ -1,0 +1,7 @@
+vassal_nation = {
+	development_cost = 0.0
+}
+
+primitive_nation = {
+	development_cost = 0.1
+}

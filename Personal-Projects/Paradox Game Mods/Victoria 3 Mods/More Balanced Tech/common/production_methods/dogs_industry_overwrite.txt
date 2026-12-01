@@ -1,0 +1,1661 @@
+
+### WOOD PMS ###
+REPLACE_OR_CREATE:pm_no_hardwood = {
+	texture = "gfx/interface/icons/production_method_icons/no_hardwood_selection.dds"
+		building_modifiers = {
+		workforce_scaled = {
+			# output goods
+			goods_output_hardwood_add = 1				# Was 0
+			}
+		}
+}
+
+REPLACE_OR_CREATE:pm_hardwood = {
+	texture = "gfx/interface/icons/production_method_icons/hardwood_selection.dds"
+	building_modifiers = {
+		workforce_scaled = {
+			# output goods
+			goods_output_wood_add = -25
+			goods_output_hardwood_add = 11				# Was 10, added 1 to remove advantage of no hardwood
+		}
+	}
+}
+
+REPLACE_OR_CREATE:pm_increased_hardwood = {
+	texture = "gfx/interface/icons/production_method_icons/increased_hardwood.dds"
+
+	unlocking_production_methods = {
+		pm_saw_mills
+		pm_electric_saw_mills
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			# output goods
+			goods_output_wood_add = -40
+			goods_output_hardwood_add = 21				# Was 20, added 1 to remove advantage of no hardwood
+		}
+	}
+}
+
+REPLACE_OR_CREATE:pm_electric_saw_mills = {
+	texture = "gfx/interface/icons/production_method_icons/electric_saw_mills.dds"
+	unlocking_technologies = {
+		electrical_generation
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			# input goods
+			goods_input_tools_add = 5				# Was 10
+			goods_input_electricity_add = 5
+
+			# output goods
+			goods_output_wood_add = 100 #+800
+		}
+
+		level_scaled = {
+			# employment
+			building_employment_shopkeepers_add = 500
+			building_employment_laborers_add = 3000
+			building_employment_machinists_add = 1000
+			building_employment_engineers_add = 500
+		}
+	}
+
+	required_input_goods = electricity
+}
+
+
+REPLACE_OR_CREATE:pm_chainsaws = {
+	texture = "gfx/interface/icons/production_method_icons/chainsaws.dds"
+	unlocking_technologies = {
+		combustion_engine
+	}
+	disallowing_laws = {
+		law_industry_banned
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			# input goods
+			goods_input_engines_add = 1
+			goods_input_oil_add = 4
+			# output goods
+			goods_output_wood_add = 10				# Was 0
+			goods_output_hardwood_add = 5			# Was 0
+		}
+
+		level_scaled = {
+			# employment
+			building_employment_laborers_add = -1500
+			building_employment_engineers_add = 250
+		}
+	}
+}
+
+
+### Fishing PMS ###
+REPLACE_OR_CREATE:pm_refrigerated_storage_building_fishing_wharf = {
+	texture = "gfx/interface/icons/production_method_icons/refrigerated_storage.dds"
+
+	unlocking_technologies = {
+		pasteurization
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			# input
+			goods_input_electricity_add = 5
+			# output
+			goods_output_fish_add = 10 				# Was 0
+		}
+
+		level_scaled = {
+			# employment
+			building_employment_laborers_add = -1000
+		}
+	}
+
+	required_input_goods = electricity
+}
+
+REPLACE_OR_CREATE:pm_refrigerated_rail_cars_building_fishing_wharf = {
+	texture = "gfx/interface/icons/production_method_icons/refrigerated_rail_cars.dds"
+
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 15
+		}
+	}
+
+	unlocking_technologies = {
+		electric_railway
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			# input
+			goods_input_electricity_add = 5
+			goods_input_transportation_add = 5
+			# output
+			goods_output_fish_add = 20				# Was 0
+		}
+
+		level_scaled = {
+			# employment
+			building_employment_laborers_add = -2000
+		}
+	}
+
+	required_input_goods = electricity
+}
+
+REPLACE_OR_CREATE:pm_flash_freezing_building_fishing_wharf = {
+	texture = "gfx/interface/icons/production_method_icons/flash_refrigerated.dds"
+
+	unlocking_technologies = {
+		flash_freezing
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			# input
+			goods_input_electricity_add = 7
+			goods_input_transportation_add = 7
+			# output
+			goods_output_fish_add = 30				# Was 0
+		}
+
+		level_scaled = {
+			# employment
+			building_employment_laborers_add = -3000
+		}
+	}
+
+	required_input_goods = electricity
+}
+
+### Whaling PMS ###
+REPLACE_OR_CREATE:pm_refrigerated_storage_building_whaling_station = {
+	texture = "gfx/interface/icons/production_method_icons/refrigerated_storage.dds"
+
+	unlocking_technologies = {
+		pasteurization
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			# input
+			goods_input_electricity_add = 5
+			# output
+			goods_output_meat_add = 5				# Was 0
+		}
+
+		level_scaled = {
+			# employment
+			building_employment_laborers_add = -1000
+		}
+	}
+
+	required_input_goods = electricity
+}
+
+REPLACE_OR_CREATE:pm_refrigerated_rail_cars_building_whaling_station = {
+	texture = "gfx/interface/icons/production_method_icons/refrigerated_rail_cars.dds"
+
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 15
+		}
+	}
+
+	unlocking_technologies = {
+		electric_railway
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			# input
+			goods_input_electricity_add = 5
+			goods_input_transportation_add = 5
+			# output
+			goods_output_meat_add = 10				# Was 0
+			
+		}
+
+		level_scaled = {
+			# employment
+			building_employment_laborers_add = -2000
+		}
+	}
+
+	required_input_goods = electricity
+}
+
+REPLACE_OR_CREATE:pm_flash_freezing_building_whaling_station = {
+	texture = "gfx/interface/icons/production_method_icons/flash_refrigerated.dds"
+
+	unlocking_technologies = {
+		flash_freezing
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			# input
+			goods_input_electricity_add = 7
+			goods_input_transportation_add = 7
+			# output
+			goods_output_meat_add = 15			# Was 0
+		}
+
+		level_scaled = {
+			# employment
+			building_employment_laborers_add = -3000
+		}
+	}
+
+	required_input_goods = electricity
+}
+
+### Groceries PMS ###
+REPLACE_OR_CREATE:pm_pot_stills = {
+	texture = "gfx/interface/icons/production_method_icons/pot_stills.dds"
+
+	unlocking_technologies = {
+		distillation
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			# input goods
+			goods_input_sugar_add = 25
+			goods_input_grain_add = 10				# Was 0
+
+			# output goods
+			goods_output_liquor_add = 60
+			goods_output_groceries_add = -20 		# was -30
+		}
+
+		level_scaled = {
+			# profit = 150 (13.6)
+			building_employment_shopkeepers_add = 100	# x2.0 = 200 laborer wages
+			building_employment_machinists_add = 250	# x1.5 = 375 laborer wages
+		}
+	}
+}
+
+REPLACE_OR_CREATE:pm_patent_stills = {
+	texture = "gfx/interface/icons/production_method_icons/patent_stills.dds"
+
+	unlocking_technologies = {
+		fractional_distillation
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			# input goods
+			goods_input_sugar_add = 25			
+			goods_input_glass_add = 10			
+			goods_input_grain_add = 10				# was 0
+
+			# output goods
+			goods_output_liquor_add = 100			
+			goods_output_groceries_add = -30		# was -40
+		}
+
+		level_scaled = {
+			# profit = 650 (19.3)
+			building_employment_shopkeepers_add = 200	# x2.0 = 400 laborer wages
+			building_employment_machinists_add = 500	# x1.5 = 750 laborer wages
+			building_employment_engineers_add = 200		# x3.0 = 600 laborer wages
+		}
+	}
+}
+
+REPLACE_OR_CREATE:pm_automated_bakery = {
+	texture = "gfx/interface/icons/production_method_icons/automated_bakery.dds"
+
+	disallowing_laws = {
+		law_industry_banned
+	}
+
+	unlocking_technologies = {
+		dough_rollers
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			# input goods
+			goods_input_tools_add = 10		# x40 = 400
+			# output goods
+			goods_output_groceries_add = 15	# was 0
+		}
+
+		level_scaled = {
+			# was profit = -400 (break-even when annual laborer wage > 8.32) Now idk, but definitely better!
+			building_employment_laborers_add = -2500
+		}
+	}
+}
+
+### Clothing PMS ###
+REPLACE_OR_CREATE:pm_mechanized_looms = {
+	texture = "gfx/interface/icons/production_method_icons/mechanized_looms.dds"
+
+	unlocking_technologies = {
+		mechanized_workshops
+	}
+
+	disallowing_laws = {
+		law_industry_banned
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			# input goods
+			goods_input_tools_add = 5				
+			# output goods
+			goods_output_clothes_add = 5			# was 0
+		}
+
+		level_scaled = {
+			# profit = -200 (break-even when annual laborer wage > 6.9)
+			building_employment_laborers_add = -1500
+		}
+	}
+}
+
+REPLACE_OR_CREATE:pm_automatic_power_looms = {
+	texture = "gfx/interface/icons/production_method_icons/automatic_power_looms.dds"
+
+	unlocking_technologies = {
+		electrical_capacitors
+	}
+
+	disallowing_laws = {
+		law_industry_banned
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			# input goods
+			goods_input_tools_add = 5			
+			goods_input_electricity_add = 10			
+			# output goods
+			goods_output_clothes_add = 15			# was 0
+		}
+
+		level_scaled = {
+			# profit = -500 (break-even when annual laborer wage > 10.4)
+			building_employment_laborers_add = -2500
+		}
+	}
+
+	required_input_goods = electricity
+}
+
+### Furniture PMS ###
+REPLACE_OR_CREATE:pm_handcrafted_furniture = {
+	texture = "gfx/interface/icons/production_method_icons/furniture_handicraft.dds"
+
+	building_modifiers = {
+		workforce_scaled = {
+			# input goods
+			goods_input_wood_add = 30
+			goods_input_fabric_add = 10
+
+			# output goods
+			goods_output_furniture_add = 40			# was 45
+			goods_output_luxury_furniture_add = 5	# was 0
+		}
+
+		level_scaled = {
+			# profit = 550 (6.4)
+			building_employment_shopkeepers_add = 500
+			building_employment_laborers_add = 4500
+		}
+	}
+}
+
+REPLACE_OR_CREATE:pm_precision_tools = {
+	texture = "gfx/interface/icons/production_method_icons/precision_tools.dds"
+
+	unlocking_technologies = {
+		mechanical_tools
+	}
+
+	unlocking_production_methods = {
+		pm_lathe
+		pm_mechanized_workshops
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			# input goods
+			goods_input_hardwood_add = 25	
+			goods_input_tools_add = 10		
+			goods_input_wood_add = -25		
+
+			# output goods
+			goods_output_furniture_add = -50			# was -55
+			goods_output_luxury_furniture_add = 55		
+		}
+
+		level_scaled = {
+			building_employment_shopkeepers_add = 1000
+		}
+	}
+}
+
+REPLACE_OR_CREATE:pm_watertube_boiler_building_furniture_manufactory = {
+	texture = "gfx/interface/icons/production_method_icons/watertube_boiler.dds"
+
+	unlocking_technologies = {
+		watertube_boiler
+	}
+
+	disallowing_laws = {
+		law_industry_banned
+	}
+
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 5
+		}
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			# input goods
+			goods_input_tools_add = 5
+			goods_input_coal_add = 5
+			# output goods
+			goods_output_furniture_add = 2			# was 0
+		}
+
+		level_scaled = {
+			building_employment_laborers_add = -1500
+		}
+	}
+}
+
+REPLACE_OR_CREATE:pm_rotary_valve_engine_building_furniture_manufactory = {
+	texture = "gfx/interface/icons/production_method_icons/rotary_valve_engine.dds"
+
+	unlocking_technologies = {
+		rotary_valve_engine
+	}
+
+	disallowing_laws = {
+		law_industry_banned
+	}
+
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 10
+		}
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			# input goods
+			goods_input_tools_add = 5
+			goods_input_coal_add = 10
+			# output goods
+			goods_output_furniture_add = 5			# was 0
+		}
+
+		level_scaled = {
+			building_employment_laborers_add = -2000
+		}
+	}
+}
+
+REPLACE_OR_CREATE:pm_assembly_lines_building_furniture_manufactory = {
+	texture = "gfx/interface/icons/production_method_icons/assembly_lines.dds"
+
+	unlocking_technologies = {
+		conveyors
+	}
+
+	disallowing_laws = {
+		law_industry_banned
+	}
+
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 10
+		}
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			# input goods
+			goods_input_tools_add = 5
+			goods_input_oil_add = 5
+			goods_input_electricity_add = 5
+			# output goods
+			goods_output_furniture_add = 15			# was 0
+		}
+
+		level_scaled = {
+			building_employment_laborers_add = -3000
+		}
+	}
+
+	required_input_goods = electricity
+}
+
+### Tools ###
+REPLACE_OR_CREATE:pm_watertube_boiler_building_tooling_workshop = {
+	texture = "gfx/interface/icons/production_method_icons/watertube_boiler.dds"
+
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 5
+		}
+	}
+
+	unlocking_technologies = {
+		watertube_boiler
+	}
+
+	disallowing_laws = {
+		law_industry_banned
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_coal_add = 10
+			# output goods
+			goods_output_tools_add = 2			# was 0
+		}
+
+		level_scaled = {
+			building_employment_laborers_add = -1500
+		}
+	}
+}
+
+REPLACE_OR_CREATE:pm_rotary_valve_engine_building_tooling_workshop = {
+	texture = "gfx/interface/icons/production_method_icons/rotary_valve_engine.dds"
+
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 10
+		}
+	}
+
+	unlocking_technologies = {
+		rotary_valve_engine
+	}
+
+	disallowing_laws = {
+		law_industry_banned
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_coal_add = 15
+			# output goods
+			goods_output_tools_add = 5			# was 0
+		}
+
+		level_scaled = {
+			building_employment_laborers_add = -2000
+		}
+	}
+}
+
+REPLACE_OR_CREATE:pm_assembly_lines_building_tooling_workshop = {
+	texture = "gfx/interface/icons/production_method_icons/assembly_lines.dds"
+
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 5
+		}
+	}
+
+	unlocking_technologies = {
+		conveyors
+	}
+
+	disallowing_laws = {
+		law_industry_banned
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_oil_add = 10
+			goods_input_electricity_add = 5
+			# output goods
+			goods_output_tools_add = 15			# was 0
+		}
+
+		level_scaled = {
+			building_employment_laborers_add = -3000
+		}
+	}
+
+	required_input_goods = electricity
+}
+
+
+
+### Glass PMS ###
+REPLACE_OR_CREATE:pm_automatic_bottle_blowers = {
+	texture = "gfx/interface/icons/production_method_icons/automated_bottle_blowers.dds"
+
+	unlocking_technologies = {
+		automatic_bottle_blowers
+	}
+
+	disallowing_laws = {
+		law_industry_banned
+	}
+
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 5
+		}
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			# input goods
+			goods_input_tools_add = 2
+			goods_input_engines_add = 2
+			goods_input_oil_add = 5
+			# output goods
+			goods_output_glass_add = 15			# was 0
+		}
+
+		level_scaled = {
+			building_employment_laborers_add = -2500
+		}
+	}
+}
+
+### Paper PMS ###
+REPLACE_OR_CREATE:pm_watertube_boiler_building_paper_mill = {
+	texture = "gfx/interface/icons/production_method_icons/watertube_boiler.dds"
+
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 5
+		}
+	}
+
+	unlocking_technologies = {
+		watertube_boiler
+	}
+
+	disallowing_laws = {
+		law_industry_banned
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			# input goods
+			goods_input_tools_add = 5
+			goods_input_coal_add = 5
+			# output goods
+			goods_output_paper_add = 2			# Was 0
+		}
+
+		level_scaled = {
+			building_employment_laborers_add = -1500
+		}
+	}
+}
+
+REPLACE_OR_CREATE:pm_rotary_valve_engine_building_paper_mill = {
+	texture = "gfx/interface/icons/production_method_icons/rotary_valve_engine.dds"
+
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 10
+		}
+	}
+
+	unlocking_technologies = {
+		rotary_valve_engine
+	}
+
+	disallowing_laws = {
+		law_industry_banned
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			# input goods
+			goods_input_tools_add = 5
+			goods_input_coal_add = 10
+			# output goods
+			goods_output_paper_add = 5			# Was 0
+		}
+
+		level_scaled = {
+			building_employment_laborers_add = -2000
+		}
+	}
+}
+
+### Steel Mill PMS ###
+REPLACE_OR_CREATE:pm_watertube_boiler_building_steel_mill = {
+	texture = "gfx/interface/icons/production_method_icons/watertube_boiler.dds"
+
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 5
+		}
+	}
+
+	unlocking_technologies = {
+		watertube_boiler
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			# input goods
+			goods_input_tools_add = 5
+			goods_input_coal_add = 5
+			# output goods
+			goods_output_steel_add = 5				# was 0
+		}
+
+		level_scaled = {
+			building_employment_laborers_add = -1500
+		}
+	}
+}
+
+REPLACE_OR_CREATE:pm_rotary_valve_engine_building_steel_mill = {
+	texture = "gfx/interface/icons/production_method_icons/rotary_valve_engine.dds"
+
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 10
+		}
+	}
+
+	unlocking_technologies = {
+		rotary_valve_engine
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			# input goods
+			goods_input_tools_add = 5
+			goods_input_coal_add = 10
+			# output goods
+			goods_output_steel_add = 10				# was 0
+		}
+
+		level_scaled = {
+			building_employment_laborers_add = -2000
+		}
+	}
+}
+
+### Motors/Engines ###
+REPLACE_OR_CREATE:pm_watertube_boiler_building_motor_industry = {
+	texture = "gfx/interface/icons/production_method_icons/watertube_boiler.dds"
+
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 5
+		}
+	}
+
+	unlocking_technologies = {
+		watertube_boiler
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			# input goods
+			goods_input_tools_add = 5
+			goods_input_coal_add = 5
+			# output goods
+			goods_output_engines_add = 2				# was 0
+		}
+
+		level_scaled = {
+			building_employment_laborers_add = -500
+			building_employment_machinists_add = -500
+		}
+	}
+}
+
+REPLACE_OR_CREATE:pm_rotary_valve_engine_building_motor_industry = {
+	texture = "gfx/interface/icons/production_method_icons/rotary_valve_engine.dds"
+
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 10
+		}
+	}
+
+	unlocking_technologies = {
+		rotary_valve_engine
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			# input goods
+			goods_input_tools_add = 5
+			goods_input_coal_add = 10
+			# output goods
+			goods_output_engines_add = 5				# was 0
+		}
+
+		level_scaled = {
+			building_employment_laborers_add = -1000
+			building_employment_machinists_add = -500
+		}
+	}
+}
+
+REPLACE_OR_CREATE:pm_assembly_lines_building_motor_industry = {
+	texture = "gfx/interface/icons/production_method_icons/assembly_lines.dds"
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 15
+		}
+	}
+
+	unlocking_technologies = {
+		conveyors
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			# input goods
+			goods_input_tools_add = 5
+			goods_input_oil_add = 5
+			goods_input_electricity_add = 5
+			# output goods
+			goods_output_engines_add = 15				# was 0
+		}
+
+		level_scaled = {
+			building_employment_laborers_add = -1500
+			building_employment_machinists_add = -500
+		}
+	}
+
+	required_input_goods = electricity
+}
+
+### Automotive ###
+REPLACE_OR_CREATE:pm_assembly_lines_building_automotive_industry = {
+	texture = "gfx/interface/icons/production_method_icons/assembly_lines.dds"
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 15
+		}
+	}
+
+	unlocking_technologies = {
+		conveyors
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			# input goods
+			goods_input_tools_add = 5
+			goods_input_oil_add = 5
+			goods_input_electricity_add = 5
+			# output goods
+			goods_output_automobiles_add = 10				# was 0
+		}
+
+		level_scaled = {
+			building_employment_laborers_add = -1500
+		}
+	}
+
+	required_input_goods = electricity
+}
+
+### Arms PMS ###
+REPLACE_OR_CREATE:pm_rotary_valve_engine_building_arms_industry = {
+	texture = "gfx/interface/icons/production_method_icons/rotary_valve_engine.dds"
+
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 10
+		}
+	}
+
+	unlocking_technologies = {
+		rotary_valve_engine
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_coal_add = 10
+			# output goods
+			goods_output_small_arms_add = 5				# was 0
+		}
+
+		level_scaled = {
+			building_employment_laborers_add = -2000
+		}
+	}
+}
+
+REPLACE_OR_CREATE:pm_assembly_lines_building_arms_industry = {
+	texture = "gfx/interface/icons/production_method_icons/assembly_lines.dds"
+
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 10
+		}
+	}
+
+	unlocking_technologies = {
+		conveyors
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_oil_add = 10
+			goods_input_electricity_add = 5
+			# output goods
+			goods_output_small_arms_add = 15		# was 0
+		}
+
+		level_scaled = {
+			building_employment_laborers_add = -2500
+		}
+	}
+
+	required_input_goods = electricity
+}
+
+### Munitions ###
+REPLACE_OR_CREATE:pm_rotary_valve_engine_building_munition_plant = {
+	texture = "gfx/interface/icons/production_method_icons/rotary_valve_engine.dds"
+
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 10
+		}
+	}
+
+	unlocking_technologies = {
+		rotary_valve_engine
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_coal_add = 10
+			# output goods
+			goods_output_ammunition_add = 5				# was 0
+		}
+
+		level_scaled = {
+			building_employment_laborers_add = -2000
+		}
+	}
+}
+
+REPLACE_OR_CREATE:pm_assembly_lines_building_munition_plant = {
+	texture = "gfx/interface/icons/production_method_icons/assembly_lines.dds"
+
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 10
+		}
+	}
+
+	unlocking_technologies = {
+		conveyors
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_oil_add = 10
+			goods_input_electricity_add = 5
+			# output goods
+			goods_output_ammunition_add = 15				# was 0
+		}
+
+		level_scaled = {
+			building_employment_laborers_add = -2500
+		}
+	}
+
+	required_input_goods = electricity
+}
+
+### Agriculture ###
+REPLACE_OR_CREATE:pm_sugar_beets = {
+	texture = "gfx/interface/icons/production_method_icons/sugar_beets.dds"
+
+	unlocking_technologies = {
+		fractional_distillation
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			goods_output_grain_add = -10			# was -5
+			goods_output_sugar_add = 9				# was 4
+		}
+	}
+}
+
+REPLACE_OR_CREATE:pm_tools = {
+	texture = "gfx/interface/icons/production_method_icons/harvesting_tools.dds"
+
+	building_modifiers = {
+		workforce_scaled = {
+			# input goods
+			goods_input_tools_add = 2
+			# output goods
+			goods_output_grain_add = 5				# was 0
+		}
+
+		level_scaled = {
+			building_employment_laborers_add = -1000
+		}
+	}
+}
+
+REPLACE_OR_CREATE:pm_steam_threshers = {
+	texture = "gfx/interface/icons/production_method_icons/steam_powered_threshers.dds"
+
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 10
+		}
+	}
+
+	unlocking_technologies = {
+		threshing_machine
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			# input goods
+			goods_input_tools_add = 2
+			goods_input_coal_add = 1
+			# output goods
+			goods_output_grain_add = 10				# was 0
+		}
+
+		level_scaled = {
+			building_employment_laborers_add = -1500
+		}
+	}
+}
+
+REPLACE_OR_CREATE:pm_tractors = {
+	texture = "gfx/interface/icons/production_method_icons/tractors.dds"
+
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 15
+		}
+	}
+
+	unlocking_technologies = {
+		mechanized_farming
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			# input goods
+			goods_input_coal_add = 2
+			goods_input_engines_add = 1
+			# output goods
+			goods_output_grain_add = 15				# was 0
+		}
+
+		level_scaled = {
+			building_employment_laborers_add = -2000
+		}
+	}
+}
+
+REPLACE_OR_CREATE:pm_tools_building_rice_farm = {
+	texture = "gfx/interface/icons/production_method_icons/harvesting_tools.dds"
+
+	building_modifiers = {
+		workforce_scaled = {
+			# input goods
+			goods_input_tools_add = 4
+			# output goods
+			goods_output_grain_add = 5				# was 0
+		}
+
+		level_scaled = {
+			building_employment_laborers_add = -2000
+		}
+	}
+}
+
+REPLACE_OR_CREATE:pm_steam_threshers_building_rice_farm = {
+	texture = "gfx/interface/icons/production_method_icons/steam_powered_threshers.dds"
+
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 10
+		}
+	}
+
+	unlocking_technologies = {
+		threshing_machine
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			# input goods
+			goods_input_tools_add = 4
+			goods_input_coal_add = 2
+			# output goods
+			goods_output_grain_add = 10				# was 0
+		}
+
+		level_scaled = {
+			building_employment_laborers_add = -3000
+		}
+	}
+}
+
+
+REPLACE_OR_CREATE:pm_compression_ignition_tractors = {
+	texture = "gfx/interface/icons/production_method_icons/compression_ignition_tractors.dds"
+
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 20
+		}
+	}
+
+	unlocking_technologies = {
+		compression_ignition
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			# input goods
+			goods_input_oil_add = 2
+			goods_input_engines_add = 1
+			# output goods
+			goods_output_grain_add = 15				# was 0
+		}
+
+		level_scaled = {
+			building_employment_laborers_add = -2500
+		}
+	}
+}
+
+### RANCHES ###
+REPLACE_OR_CREATE:pm_refrigerated_storage_building_livestock_ranch = {
+	texture = "gfx/interface/icons/production_method_icons/refrigerated_storage.dds"
+
+	unlocking_technologies = {
+		pasteurization
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 1
+			# output
+			goods_output_meat_add = 5				# Was 0
+		}
+
+		level_scaled = {
+			building_employment_laborers_add = -500
+		}
+	}
+
+	required_input_goods = electricity
+}
+
+REPLACE_OR_CREATE:pm_refrigerated_rail_cars_building_livestock_ranch = {
+	texture = "gfx/interface/icons/production_method_icons/refrigerated_rail_cars.dds"
+
+	unlocking_technologies = {
+		electric_railway
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 1
+			goods_input_transportation_add = 1
+			# output
+			goods_output_meat_add = 10				# Was 0
+		}
+
+		level_scaled = {
+			building_employment_laborers_add = -1000
+		}
+	}
+
+	required_input_goods = electricity
+}
+
+### Railways ### 		# adapted from starry inori's lovely "make my railroad profitable again!" Found Here: https://steamcommunity.com/sharedfiles/filedetails/?id=3110785319
+REPLACE_OR_CREATE:pm_steam_trains_principle_transport_3 = {
+	texture = "gfx/interface/icons/production_method_icons/trains_steam.dds"
+	is_hidden_when_unavailable = yes
+
+	unlocking_principles = {
+		principle_transport_3
+	}
+
+	unlocking_technologies = {
+		steel_railway_cars
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_engines_add = 5 		# was 6
+			goods_input_coal_add = 4 
+			goods_output_transportation_add = 30
+		}
+		level_scaled = {
+			building_employment_laborers_add = 500
+			building_employment_machinists_add = 300
+			building_employment_clerks_add = 200
+		}
+	}
+
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 25
+		}
+		unscaled = {
+			state_market_access_price_impact = 0.05
+			state_infrastructure_add = 30
+		}
+	}
+}
+
+REPLACE_OR_CREATE:pm_electric_trains_principle_transport_3 = {
+	texture = "gfx/interface/icons/production_method_icons/trains_electric.dds"
+	is_hidden_when_unavailable = yes
+
+	unlocking_principles = {
+		principle_transport_3
+	}
+
+	unlocking_technologies = {
+		electric_railway
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_engines_add = 5 			# was 6
+			goods_input_electricity_add = 5 		# was 4
+			goods_output_transportation_add = 40 	
+		}
+		level_scaled = {
+			building_employment_laborers_add = 400
+			building_employment_machinists_add = 350
+			building_employment_engineers_add = 50
+			building_employment_clerks_add = 200
+		}
+	}
+
+	state_modifiers = {
+		unscaled = {
+			state_market_access_price_impact = 0.1
+			state_infrastructure_add = 40
+		}
+	}
+
+	required_input_goods = electricity
+}
+
+REPLACE_OR_CREATE:pm_diesel_trains_principle_transport_3 = {
+	texture = "gfx/interface/icons/production_method_icons/trains_diesel.dds"
+	is_hidden_when_unavailable = yes
+
+	unlocking_principles = {
+		principle_transport_3
+	}
+
+	unlocking_technologies = {
+		compression_ignition
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_engines_add = 5 		# was 6
+			goods_input_oil_add = 8 
+			goods_output_transportation_add = 50 
+		}
+		level_scaled = {
+			building_employment_laborers_add = 400
+			building_employment_machinists_add = 300
+			building_employment_engineers_add = 100
+			building_employment_clerks_add = 200
+		}
+	}
+
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 20
+		}
+	unscaled = {
+			state_market_access_price_impact = 0.15
+			state_infrastructure_add = 55
+		}
+	}
+}
+
+REPLACE_OR_CREATE:pm_early_trains = {
+	texture = "gfx/interface/icons/production_method_icons/experimental_trains.dds"
+
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_engines_add = 5 # 300
+			goods_input_coal_add = 2 # 60
+			goods_output_transportation_add = 20 # 600
+		}
+		level_scaled = {
+			building_employment_laborers_add = 600
+			building_employment_machinists_add = 200
+			building_employment_clerks_add = 200
+		}
+	}
+
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 25
+		}
+		unscaled = {
+			state_infrastructure_add = 20
+		}
+	}
+}
+
+REPLACE_OR_CREATE:pm_steam_trains = {
+	texture = "gfx/interface/icons/production_method_icons/trains_steam.dds"
+	replacement_if_valid = pm_steam_trains_principle_transport_3
+
+	unlocking_technologies = {
+		steel_railway_cars
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_engines_add = 5 # 300
+			goods_input_coal_add = 3 # 90
+			goods_output_transportation_add = 25 # 750
+		}
+		level_scaled = {
+			building_employment_laborers_add = 500
+			building_employment_machinists_add = 300
+			building_employment_clerks_add = 200
+		}
+	}
+
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 20
+		}
+		unscaled = {
+			state_market_access_price_impact = 0.025
+			state_infrastructure_add = 25
+		}
+	}
+}
+
+
+REPLACE_OR_CREATE:pm_electric_trains = {
+	texture = "gfx/interface/icons/production_method_icons/trains_electric.dds"
+	replacement_if_valid = pm_electric_trains_principle_transport_3
+
+	unlocking_technologies = {
+		electric_railway
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_engines_add = 5 # 300
+			goods_input_electricity_add = 6 # 180
+			goods_output_transportation_add = 30 # 1050
+		}
+		level_scaled = {
+			building_employment_laborers_add = 400
+			building_employment_machinists_add = 350
+			building_employment_engineers_add = 50
+			building_employment_clerks_add = 200
+		}
+	}
+
+	state_modifiers = {
+		unscaled = {
+			state_market_access_price_impact = 0.05
+			state_infrastructure_add = 30
+		}
+	}
+
+	required_input_goods = electricity
+}
+
+
+REPLACE_OR_CREATE:pm_diesel_trains = {
+	texture = "gfx/interface/icons/production_method_icons/trains_diesel.dds"
+	replacement_if_valid = pm_diesel_trains_principle_transport_3
+	
+	unlocking_technologies = {
+		compression_ignition
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_engines_add = 5 # 300
+			goods_input_oil_add = 6 # 240
+			goods_output_transportation_add = 40 # 1200
+		}
+		level_scaled = {
+			building_employment_laborers_add = 400
+			building_employment_machinists_add = 300
+			building_employment_engineers_add = 100
+			building_employment_clerks_add = 200
+		}
+	}
+
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 15
+		}
+		unscaled = {
+			state_market_access_price_impact = 0.1
+			state_infrastructure_add = 40
+		}
+	}
+}
+
+
+### Ports ###
+REPLACE_OR_CREATE:pm_basic_port = {
+	texture = "gfx/interface/icons/production_method_icons/basic_port.dds"
+
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_clippers_add = 5 # 300
+			goods_output_merchant_marine_add = 10 # 500
+			goods_output_transportation_add = 5
+		}
+		level_scaled = {
+			building_employment_laborers_add = 700
+			building_employment_clerks_add = 200
+			building_employment_bureaucrats_add = 100
+		}
+	}
+
+	country_modifiers = {
+		workforce_scaled = {
+			country_convoys_capacity_add = 100
+		}
+	}
+	state_modifiers = {
+		workforce_scaled = {
+			state_infrastructure_add = 3
+		}
+		level_scaled = {
+			state_trade_capacity_mult = 0.01		# was 0
+		}
+	}
+}
+
+REPLACE_OR_CREATE:pm_industrial_port = {
+	texture = "gfx/interface/icons/production_method_icons/industrial_port.dds"
+
+	unlocking_technologies = {
+		gantry_cranes
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_steamers_add = 5 # 350
+			goods_input_coal_add = 5 # 150
+			goods_output_merchant_marine_add = 20 # 1000
+			goods_output_transportation_add = 10
+		}
+		level_scaled = {
+			building_employment_laborers_add = 500
+			building_employment_machinists_add = 200
+			building_employment_clerks_add = 200
+			building_employment_bureaucrats_add = 100
+		}
+	}
+
+	country_modifiers = {
+		workforce_scaled = {
+			country_convoys_capacity_add = 150
+		}
+	}
+	state_modifiers = {
+		workforce_scaled = {
+			state_infrastructure_add = 4
+		}
+		level_scaled = {
+			state_trade_capacity_mult = 0.015		# was 0
+		}
+	}
+}
+
+REPLACE_OR_CREATE:pm_modern_port = {
+	texture = "gfx/interface/icons/production_method_icons/modern_port.dds"
+	unlocking_technologies = {
+		concrete_dockyards
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_steamers_add = 5 # 350
+			goods_input_oil_add = 10 # 400
+			goods_output_merchant_marine_add = 30 # 1500
+			goods_output_transportation_add = 20
+		}
+		level_scaled = {
+			building_employment_laborers_add = 400
+			building_employment_machinists_add = 250
+			building_employment_engineers_add = 50
+			building_employment_clerks_add = 200
+			building_employment_bureaucrats_add = 100
+		}
+	}
+
+	country_modifiers = {
+		workforce_scaled = {
+			country_convoys_capacity_add = 200
+		}
+	}
+	state_modifiers = {
+		workforce_scaled = {
+			state_infrastructure_add = 5
+		}
+		level_scaled = {
+			state_trade_capacity_mult = 0.02		# was 0
+		}
+	}
+}
+
+### Rubber ###
+
+REPLACE_OR_CREATE:wild_rubber_collection = {
+	texture = "gfx/interface/icons/production_method_icons/plantation_production.dds"
+
+	}
+}
+
+
+REPLACE_OR_CREATE:herringbone_tapping = {
+	texture = "gfx/interface/icons/production_method_icons/plantation_production.dds"
+
+	unlocking_technologies = {
+		improved_fertilizer
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			goods_output_rubber_add = 20
+		}
+
+		level_scaled = {
+			building_employment_laborers_add = 500
+		}
+	}
+}
+
+REPLACE_OR_CREATE:scientific_hevea_plantations = {
+	texture = "gfx/interface/icons/production_method_icons/plantation_production.dds"
+
+	unlocking_technologies = {
+		mechanized_farming
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_fertilizer_add = 10
+			goods_output_rubber_add = 50
+		}
+
+		level_scaled = {
+			building_employment_laborers_add = 300
+			building_employment_farmers_add = 200
+			building_employment_academics_add = 10
+		}
+	}
+}
+
+### Oil ###
+
+REPLACE_OR_CREATE:pm_waterflooding = {
+	texture = "gfx/interface/icons/production_method_icons/combustion_derricks.dds"
+
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 15
+		}
+	}
+
+	unlocking_technologies = {
+		compression_ignition
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			# input goods
+			goods_input_engines_add = 15
+			goods_input_electricity_add = 10
+
+			# output goods
+			goods_output_oil_add = 150
+		}
+
+		level_scaled = {
+			building_employment_shopkeepers_add = 500
+			building_employment_laborers_add = 2500
+			building_employment_machinists_add = 2000
+			building_employment_engineers_add = 1500
+		}
+	}
+}

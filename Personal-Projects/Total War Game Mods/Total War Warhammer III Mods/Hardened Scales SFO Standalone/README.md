@@ -1,0 +1,1 @@
+Link to the mod Hardened Scales - SFO Standalone on the Steam Workshop : https://steamcommunity.com/sharedfiles/filedetails/?id=3572414887

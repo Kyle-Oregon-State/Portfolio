@@ -1,0 +1,191 @@
+
+#Decentralized Rule
+decentralized_rule = {
+		Potential = {
+			OR = {
+				vassal = 1
+				march = 1 
+				personal_union = 1
+				client_state = 1
+			}
+			NOT = {
+			num_of_territories = 3
+			}
+			OR = {
+			num_of_cities = 13
+			num_of_states = 5
+			}
+		}
+		Trigger = {
+		num_of_subjects = 3
+		}
+		
+		diplomatic_upkeep = 1
+		global_tax_modifier = -0.05
+		vassal_forcelimit_bonus = 0.05
+		diplomatic_annexation_cost = 0.1
+		liberty_desire_from_subject_development = -0.1
+}
+
+#Largely Decentralized Rule
+largely_decentralized_rule = {
+		Potential = {
+			OR = {
+				vassal = 1
+				march = 1
+				personal_union = 1
+				client_state = 1
+			}
+			NOT = {
+			num_of_territories = 3
+			}
+			OR = {
+			num_of_cities = 13
+			num_of_states = 5
+			}
+		}
+		Trigger = {
+		num_of_subjects = 5
+		}
+
+		diplomatic_upkeep = 1
+		global_tax_modifier = -0.05
+		vassal_forcelimit_bonus = 0.1
+		vassal_income = 0.1
+		improve_relation_modifier = 0.05
+		diplomatic_reputation = 0.5
+		diplomatic_annexation_cost = 0.4
+		accept_vassalization_reasons = 10
+		liberty_desire_from_subject_development = -0.15
+		global_autonomy = 0.05
+		development_cost = -0.05
+}
+
+#League of States
+league_of_states = {
+		Potential = {
+		OR = {
+			vassal = 1
+			march = 1
+			personal_union = 1
+			client_state = 1
+		}
+		NOT = {
+			num_of_states = 5
+			num_of_cities = 13
+			}
+		}
+		Trigger = {
+		core_percentage = 1
+		num_of_subjects = 3
+		}
+
+		diplomatic_upkeep = 6
+		vassal_forcelimit_bonus = 0.25
+		vassal_income = 0.2
+		improve_relation_modifier = 0.1
+		diplomatic_reputation = 1
+		diplomatic_annexation_cost = 2
+		accept_vassalization_reasons = 15
+		liberty_desire_from_subject_development = -0.5
+		liberty_desire = -20
+		development_cost = -0.1
+}
+
+#Centralized Rule
+centralized_rule = {
+		Potential = {
+		NOT = {
+			OR = {
+				vassal = 2
+				march = 2
+				personal_union = 3
+				client_state = 2
+			}
+			is_subject = yes
+			}
+		num_of_cities = 15
+		}
+		Trigger = {
+		core_percentage = 0.8
+			NOT = {
+			average_home_autonomy = 15
+			}
+		}
+		
+		global_tax_modifier = 0.05
+		land_forcelimit_modifier = 0.05
+		accept_vassalization_reasons = -5
+		liberty_desire_from_subject_development = 0.1
+}
+
+#Very Centralized Rule
+very_centralized_rule = {
+Potential = {
+		NOT = {
+			OR = {
+				vassal = 1
+				march = 1
+				personal_union = 2
+				client_state = 1
+				}
+			is_subject = yes
+			}
+		num_of_cities = 30
+		}
+		Trigger = {
+		core_percentage = 0.9
+			NOT = {
+			average_home_autonomy = 15
+			}
+		}
+		
+		global_tax_modifier = 0.05
+		land_forcelimit_modifier = 0.05
+		global_manpower_modifier = 0.1
+		naval_forcelimit_modifier = 0.1
+		global_sailors_modifer = 0.1
+		accept_vassalization_reasons = -10
+		global_autonomy = -0.05
+		liberty_desire_from_subject_development = 0.15
+		development_cost = -0.05
+}
+
+#Nation State
+nation_state = {
+		Potential = {
+		has_unified_culture_group = yes
+		}
+		Trigger = {
+		num_of_owned_provinces_with = {
+			value = 0
+			NOT = {
+				culture = root
+				}
+			}
+		}
+		
+		land_forcelimit_modifier = 0.1
+		global_manpower_modifier = 0.25
+		naval_forcelimit_modifier = 0.1
+		global_sailors_modifer = 0.25
+		accept_vassalization_reasons = -25
+		global_autonomy = -0.1
+		defensiveness = 0.15
+		development_cost = -0.2
+		hostile_attrition = 1
+		war_exhaustion = -0.05
+		special_unit_forcelimit = 0.1
+		war_taxes_cost_modifier = -0.1
+		army_tradition_decay = -0.01
+		navy_tradition_decay = -0.01
+		enemy_core_creation = 0.25
+		prestige = 0.5
+		prestige_decay = -0.01
+		legitimacy = 1
+		republican_tradition = 0.5
+		horde_unity = 1
+		devotion = 1
+		meritocracy = 1
+		max_absolutism = 10
+}

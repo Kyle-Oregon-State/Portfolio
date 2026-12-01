@@ -1,0 +1,128 @@
+STATE_OREGON = {
+    id = 271
+    subsistence_building = "building_subsistence_farm"
+    provinces = { "x0419A4" "x06ADC6" "x0CE459" "x0F1D3D" "x103F17" "x111E67" "x17732C" "x1F5423" "x25B61A" "x25F09F" "x2743B8" "x293CFE" "x2F14A9" "x37E740" "x399A20" "x39BBAC" "x3A1A26" "x404E40" "x42EA1A" "x45A1A9" "x4960BF" "x4A00D8" "x4E26DC" "x500A3C" "x508345" "x516EE9" "x5E6688" "x637BED" "x6976E3" "x6C865B" "x70746B" "x75F5D2" "x7A125A" "x7E3484" "x7F6C55" "x80A000" "x87ED27" "x9057FD" "x9A8FE0" "x9B28DC" "x9D6DC4" "xA0C0C0" "xA0E237" "xA0ECEC" "xA22631" "xA30109" "xA87938" "xA9C13D" "xAA3291" "xB44E52" "xBB67BF" "xBC98A3" "xBDE344" "xC1118F" "xC305C5" "xC8AC77" "xCBB471" "xCD9293" "xD4E859" "xD618E3" "xD83E52" "xD87AC6" "xD8F5D7" "xDEC345" "xE0E0E0" "xE1EAB1" "xEB2D7C" "xECB422" "xEE8DD8" "xEEE2DF" "xF22299" "xF35EB7" "xF5AD68" "xF62E1E" "xF72662" "xFAEFD3" "xFB0F43" "xFE0977" }
+    traits = { "state_trait_columbia_river" "state_trait_cascades" "state_trait_oregon_coastal_forest_range" "state_trait_portland_port" "state_trait_coos_bay_port"}
+    city = "x87ED27"
+    port = "x4A00D8"
+    farm = "x7F6C55"
+    mine = "xEEE2DF"
+    wood = "xA9C13D"
+    arable_land = 200
+    arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_vineyard" }
+    capped_resources = {
+        building_logging_camp = 75
+        building_fishing_wharf = 20
+        building_whaling_station = 5
+		building_coal_mine = 10
+		building_iron_mine = 5
+		building_lead_mine = 2
+    }
+	resource = {
+        type = "building_gold_field"
+        depleted_type = "building_gold_mine"
+        undiscovered_amount = 10
+    }
+    naval_exit_id = 3154
+}
+
+STATE_CALIFORNIA = {
+    id = 326
+    subsistence_building = "building_subsistence_farm"
+    provinces = { "x032BE2" "x0425B3" "x0898A3" "x0AE895" "x0AF8FD" "x0E8D26" "x108000" "x108080" "x1116AA" "x1169B8" "x161979" "x1C6782" "x1FE069" "x2099C1" "x209FC3" "x25842F" "x25A37F" "x298876" "x2A2B04" "x2A91D8" "x2B1204" "x2C84C4" "x2CE673" "x2D1B0B" "x2F3B45" "x2F8F36" "x307D50" "x3117AA" "x33EE3B" "x370658" "x3F27C8" "x4160C1" "x42B7D9" "x441749" "x4AB8EE" "x4C2D30" "x500CAD" "x508000" "x519529" "x5625EF" "x56F5CB" "x577D08" "x5A4650" "x5EAA35" "x5EF8F5" "x607BA8" "x61A555" "x6B8E78" "x6CCFDB" "x6E6D40" "x6F44CB" "x76A57D" "x783D1D" "x7A5DA6" "x7B005B" "x7BCC6D" "x7E8E1A" "x864B45" "x8A35D2" "x8CC57E" "x8CFB9B" "x8D4E6D" "x8F1372" "x908000" "x908080" "x914E48" "x93A4C5" "x995E0F" "x9C28A4" "xA06435" "xA24DA3" "xA45ACA" "xA65FC5" "xAB1AA2" "xAF199E" "xB21AB9" "xB72458" "xB881EE" "xB8F452" "xBD0F03" "xBFE3A4" "xC1F518" "xC2E1AA" "xC4A8E9" "xC5390E" "xC54807" "xC78CD3" "xC9F623" "xCA5813" "xCBA1C9" "xCC07D4" "xCD0B47" "xD00000" "xD401D0" "xD507FA" "xD6A835" "xDAABF7" "xDBCBC6" "xDE208B" "xE4FC42" "xE6440D" "xE97768" "xEBF5A0" "xF16E88" "xF49BCD" "xF6B075" "xF7DB50" "xFD4509" "xFDC502" "xFE6E88" }
+    traits = { "state_trait_central_valley" "state_trait_northern_california_coastal_forests" }
+    city = "x5EF8F5"
+    port = "x1116AA"
+    farm = "x7A5DA6"
+    mine = "x4C2D30"
+    wood = "x607BA8"
+    arable_land = 300
+    arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_cotton_plantation" "building_vineyard" }
+    capped_resources = {
+        building_iron_mine = 33
+        building_sulfur_mine = 40
+        building_logging_camp = 40
+        building_fishing_wharf = 5
+        building_whaling_station = 6
+    }
+    resource = {
+        type = "building_gold_field"
+        depleted_type = "building_gold_mine"
+        undiscovered_amount = 12
+    }
+    resource = {
+        type = "building_oil_rig"
+        undiscovered_amount = 80
+    }
+    naval_exit_id = 3153
+}
+
+
+STATE_WASHINGTON = {
+    id = 270
+    subsistence_building = "building_subsistence_farm"
+    provinces = { "x004935" "x00A000" "x0187D7" "x036981" "x052300" "x085961" "x0A48BB" "x0D9D1A" "x20C0C0" "x227733" "x266DDD" "x2BF430" "x2CE4D9" "x2FEE4D" "x30DED0" "x3575A8" "x38322E" "x3A17A7" "x3CB52E" "x3E4D28" "x3F0EE7" "x496526" "x4F0C2D" "x551707" "x553AEE" "x5637A4" "x5DFA9B" "x639A2C" "x64DA01" "x68129D" "x6845FD" "x6AA85B" "x7147A2" "x74558E" "x872665" "x896ABB" "x8CF087" "x940588" "x9AA5A8" "x9E03D5" "xA040C0" "xA4DD56" "xA92FD8" "xAC33A4" "xB4D972" "xB5A331" "xBBBE62" "xC0F8C2" "xC77F08" "xC8CBF4" "xCD3BA9" "xCF4646" "xD31024" "xD61B40" "xD96A8E" "xDAC21E" "xDCF81F" "xF4C54B" "xFC0388" "xFFBEF7" }
+    traits = { "state_trait_columbia_river" "state_trait_cascades" }
+    city = "xA4DD56"
+    port = "xCF4646"
+    farm = "x3575A8"
+    mine = "x3A17A7"
+    wood = "xA92FD8"
+    arable_land = 180
+    arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_vineyard" }
+    capped_resources = {
+        building_coal_mine = 35
+        building_logging_camp = 50
+        building_fishing_wharf = 14
+        building_whaling_station = 5
+		building_iron_mine = 3
+		building_sulfur_mine = 10
+    }
+    naval_exit_id = 3154
+}
+
+STATE_BRITISH_COLUMBIA = {
+    id = 315
+    subsistence_building = "building_subsistence_farm"
+    provinces = { "x0019C8" "x003C0A" "x003E09" "x004080" "x0361F9" "x03A13C" "x03EA0D" "x046319" "x04D4BA" "x05085F" "x064FE6" "x06BB33" "x06EEAC" "x07C186" "x082A0F" "x084C04" "x08B5F9" "x094EE3" "x098440" "x09EC2E" "x0C324C" "x0C50AB" "x0D33A7" "x0D541B" "x0D5E87" "x0EAE6C" "x0EF29E" "x0F979F" "x0FC30C" "x0FD228" "x105E9E" "x123BDD" "x124B70" "x13BF55" "x149257" "x17186D" "x172779" "x173D99" "x17AC99" "x196BBC" "x1A457C" "x1A8981" "x1BD217" "x1C0D58" "x1C6431" "x1D0C09" "x1FD5D0" "x20156D" "x202671" "x20A6BC" "x20D07C" "x211659" "x2142B1" "x21CE74" "x22717E" "x23E4DE" "x24FAB0" "x252116" "x2541A9" "x25DD86" "x2600C9" "x2613CC" "x267F51" "x26FE6E" "x277AC6" "x27B8CB" "x27D1C9" "x28613E" "x2B750F" "x2BBEA4" "x2DA2D0" "x2E14F8" "x2F367F" "x2F6DE4" "x304439" "x3108CF" "x32E810" "x335573" "x34639F" "x34C75E" "x34C789" "x353F41" "x35417D" "x361836" "x362E8F" "x364F5D" "x367CC4" "x36EDBC" "x377B09" "x37C6AC" "x37D2E9" "x383856" "x38DFFE" "x396FB1" "x398AB7" "x3A5746" "x3B97B7" "x3D7CF6" "x3EF318" "x3F0544" "x3F6E46" "x40028F" "x411CE0" "x42CC6B" "x4383D7" "x44535C" "x453F2B" "x45712D" "x457EDC" "x45CCD8" "x462445" "x46BACD" "x475882" "x48A9D1" "x490D37" "x497376" "x4A2D16" "x4AD217" "x4AFA0E" "x4B2499" "x4C08A9" "x4CB32B" "x4D08E1" "x4D34B5" "x4D3ACE" "x4D47EB" "x4DF1B5" "x4EBD49" "x4F2908" "x501E7B" "x502BC0" "x515BE2" "x51B430" "x521640" "x5249E0" "x52C081" "x53444F" "x539C2F" "x53FA26" "x54C8A5" "x5502EC" "x56DFDD" "x58555F" "x58A2F5" "x59F3FC" "x5A6F3E" "x5A9BA4" "x5AE4F9" "x5BB5B5" "x5C6656" "x5C8E10" "x5D8407" "x5DC4E3" "x5E0CD6" "x5F06D2" "x5FBAA3" "x6031E8" "x6040C0" "x605F60" "x607082" "x60DD5F" "x611AE5" "x61CACB" "x63DABD" "x63FBF3" "x63FC5C" "x64E0B4" "x653B62" "x65E312" "x664323" "x666995" "x670613" "x671508" "x674C91" "x687C61" "x69C90F" "x6A0A2C" "x6A10E2" "x6C8005" "x6C8C52" "x6CF452" "x6D09CF" "x6D883B" "x6DFDD1" "x6E651A" "x6E8B4C" "x6EF14A" "x6F3AAF" "x7088D1" "x70AAAF" "x711438" "x738AFD" "x74B3F3" "x75646F" "x75CE92" "x768B68" "x76CD59" "x774BEA" "x77AD45" "x77FCF9" "x780F19" "x784FAC" "x795D42" "x7A8F60" "x7B567F" "x7BDC98" "x7D839E" "x7E9185" "x7EC219" "x7FD1C6" "x7FE760" "x804A90" "x81606B" "x827C30" "x83263B" "x83A2F7" "x83B2A7" "x83EC3F" "x841727" "x846BBD" "x84DAEF" "x852913" "x853C2D" "x85C5DE" "x862333" "x86384C" "x872652" "x87D0F6" "x88982E" "x893E23" "x89C9AC" "x89CEC2" "x8A0525" "x8A2D02" "x8B7E77" "x8B9B2E" "x8BC3A9" "x8C21F3" "x8D62E7" "x8D9E74" "x8DA2A3" "x8DCFDA" "x90BFEF" "x90EC1E" "x945793" "x94B02F" "x9540CC" "x95DD40" "x97F1DB" "x9860F4" "x999E9B" "x99E6CC" "x9A3053" "x9A43D9" "x9A96C1" "x9AEF89" "x9B5B04" "x9B707D" "x9BCBB0" "x9C09F4" "x9C275B" "x9C4123" "x9C4EBD" "x9D1421" "x9D30A0" "x9E2648" "xA01450" "xA0D447" "xA12143" "xA23EFD" "xA24464" "xA3CC82" "xA3DD6F" "xA4C072" "xA504BE" "xA595A4" "xA599DF" "xA5C52C" "xA697BD" "xA6B63F" "xA78118" "xA941A4" "xA968D6" "xA9C721" "xAA8177" "xAAC55E" "xAB945F" "xABA1A8" "xABC1F1" "xAD0C56" "xAD1122" "xAFE769" "xB175D9" "xB20AF0" "xB2B319" "xB34974" "xB3A699" "xB3D999" "xB44559" "xB55800" "xB6226D" "xB795CF" "xB8325D" "xB84CB1" "xB98D8C" "xB9E50C" "xBAD980" "xBB5D4E" "xBB7ED9" "xBB97D1" "xBBC5F1" "xBBF2BB" "xBC873D" "xBD2011" "xBD3E1F" "xBF338D" "xC087BC" "xC0A000" "xC0A02F" "xC0B693" "xC0C173" "xC0F62F" "xC132C8" "xC39EE7" "xC40501" "xC4F8BE" "xC50A34" "xC5762F" "xC6EB78" "xC7414D" "xC79097" "xC7AB8A" "xC826FD" "xC84186" "xC8510A" "xC8F21A" "xC9A9AB" "xCA984F" "xCB92D8" "xCBEFC9" "xCDAF46" "xCEC8BC" "xCF67BB" "xCFC60A" "xD02FBA" "xD080F5" "xD1AA6A" "xD1EAE5" "xD369B9" "xD3E426" "xD46521" "xD4AFEA" "xD5A5B1" "xD833D7" "xD9A050" "xDA096E" "xDA1E50" "xDA702A" "xDB515A" "xDB5BFC" "xDB73A1" "xDC970D" "xDCF8ED" "xDD172E" "xDDD8D9" "xDE374D" "xDE98A3" "xDE9E89" "xDFF28B" "xE01E2E" "xE02548" "xE040C0" "xE057F6" "xE06C22" "xE240D1" "xE33420" "xE3380D" "xE49B22" "xE52F87" "xE764C0" "xE77AF1" "xE7D0D3" "xE811D1" "xE85E08" "xE8D2D0" "xE973D5" "xE9756F" "xE97A12" "xE9AC75" "xE9B547" "xEDE38B" "xEE0358" "xEE19E4" "xEE83F2" "xEEF6B1" "xEF46B1" "xF0AD76" "xF0E9A1" "xF18B54" "xF216D7" "xF23E90" "xF7E225" "xFA6F59" "xFA7D25" "xFACE14" "xFBE9A2" "xFC10D7" "xFD4C5E" "xFD59A0" "xFDF070" "xFE866D" "xFEFB89" "xFF3644" "xFF5A75" }
+    traits = { "state_trait_rocky_mountains" "state_trait_columbia_river" }
+    city = "x2142B1"
+    port = "x38DFFE"
+    farm = "xD369B9"
+    mine = "x852913"
+    wood = "x383856"
+    arable_land = 40
+    arable_resources = { "building_wheat_farm" "building_livestock_ranch" }
+    capped_resources = {
+        building_coal_mine = 50
+        building_sulfur_mine = 40
+        building_logging_camp = 90
+        building_whaling_station = 10
+        building_fishing_wharf = 15
+		building_iron_mine = 10
+		building_lead_mine = 25
+    }
+    resource = {
+        type = "building_gold_field"
+        depleted_type = "building_gold_mine"
+        undiscovered_amount = 8
+    }
+    naval_exit_id = 3154
+}
+
+STATE_IDAHO = {
+    id = 272
+    subsistence_building = "building_subsistence_farm"
+    provinces = { "x0062B6" "x017C34" "x01C975" "x0456B2" "x0667C7" "x0682D7" "x06E885" "x073B66" "x0B6D01" "x0FB2AA" "x156C47" "x1E57E5" "x1F04CC" "x233F47" "x236126" "x249E28" "x25F860" "x2BCA5E" "x2C976D" "x2CC6D7" "x3B157B" "x3BC3DC" "x402080" "x40339D" "x44332A" "x4690C2" "x4A7CD8" "x4B49F2" "x4DAA8A" "x4DBE4A" "x573B27" "x73354E" "x7355BF" "x744A86" "x774CEA" "x7B1E0A" "x7B7595" "x7D5812" "x81EADA" "x82AA18" "x83926D" "x87941A" "x8C707D" "x96529F" "x9888F6" "x9D7B0E" "x9D92A7" "x9F2532" "xA1A13A" "xA1C84D" "xB20F44" "xB5C710" "xB8D005" "xB94979" "xB95EB2" "xBC0AA9" "xBFA9C4" "xC3178C" "xC998B0" "xCC869C" "xCE1B4B" "xCFD016" "xD00080" "xD06EF9" "xD484FE" "xD7B25C" "xE65BC2" "xE6B7A4" "xE6E56D" "xE836AA" "xEC9F6C" "xED64F1" "xF11FC4" "xFD9C12" }
+    traits = { "state_trait_rocky_mountains" }
+    city = "xFD9C12"
+    farm = "xA1A13A"
+    mine = "x233F47"
+    wood = "xB94979"
+    arable_land = 60
+    arable_resources = { "building_wheat_farm" "building_livestock_ranch" }
+    capped_resources = {
+        building_logging_camp = 16
+		building_lead_mine = 40
+    }
+}

@@ -1,0 +1,383 @@
+
+
+### Europe
+
+AARA_ideas = {
+	start = {
+		light_ship_power = 0.2
+		trade_efficiency = 0.2
+	}
+	
+	bonus = {
+		artillery_fire = 1
+		global_trade_goods_size_modifier = 0.1
+	}
+	
+	trigger = {
+		tag = ARA
+	}
+	free = yes
+	
+	aragon_history_of_conquest = {
+		discipline = 0.025
+		land_morale = 0.10
+	}
+	protection_of_coastlines = {
+		naval_forcelimit_modifier = 0.20
+		global_sailors_modifier = 0.25
+	}
+	ara_mediterranean_trade = {
+		trade_steering = 0.20
+	}
+	consolidation_of_the_estates = {
+		stability_cost_modifier = -0.1
+		global_unrest = -1
+	}
+	chartered_merchant_companies = {
+		global_trade_power = 0.1
+		merchants = 1
+	}
+	ara_reformed_admin = {
+		global_autonomy = -0.05
+	}
+	protection_of_the_little_folk = {
+		land_morale = 0.10
+	}
+}
+
+ALIV_ideas = {
+	start = {
+		discipline = 0.05
+		local_missionary_strength = 0.03
+	}
+	
+	bonus = {
+		cb_on_religious_enemies = yes
+		missionaries = 1
+		manpower_in_true_faith_provinces = 0.2
+	}
+	
+	trigger = {
+		tag = LIV
+	}
+	free = yes
+	
+	livonian_holy_order = {
+		devotion = 0.5
+		extra_manpower_at_religious_war = yes
+		tolerance_own = 2
+		possible_condottieri = 2.0
+		
+	}
+	livonian_knights = {
+		cavalry_power = 0.15
+		cavalry_cost = -0.15
+	}
+	livonian_divinity = {
+		warscore_cost_vs_other_religion = -0.15
+		prestige_per_development_from_conversion = 0.5
+		missionary_maintenance_cost = -0.15
+	}
+	livonian_swordbrothers = {
+		infantry_power = 0.15
+	}
+	livonian_fervor = {
+		land_morale = 0.1
+		war_exhaustion = -0.03
+		defensiveness = 0.2
+	}
+	livonian_administration = {
+		stability_cost_modifier = -0.1
+		free_leader_pool = 1
+		general_cost = -0.25
+	}
+	livonian_professionalism = {
+		yearly_army_professionalism = 0.01
+		drill_gain_modifier = 0.25
+		army_tradition_decay = -0.01
+		shock_damage_received = -0.05
+		fire_damage = 0.05
+	}
+}
+
+ASCO_Ideas = {
+	start = {
+		leader_land_shock = 1
+		land_forcelimit_modifier = 0.33
+	}
+	
+	bonus = {
+		land_maintenance_modifier = -0.15
+	}
+	
+	trigger = {
+		tag = SCO
+	}
+	free = yes
+	
+	legacy_of_william_wallace = {
+		land_morale = 0.15
+	}
+	modernised_royal_scots_navy = {
+		global_ship_cost = -0.15
+	}
+	reign_in_the_clans = {
+		global_manpower_modifier = 0.2
+	}
+	comets = {
+		stability_cost_modifier = -0.10
+	}
+	royal_revenue = {
+		global_tax_modifier = 0.1
+	}
+	basilikon_doron = {
+		legitimacy = 1
+	}
+	act_of_revocation = {
+		ae_impact = -0.15
+	}
+}
+
+
+### Africa
+
+MRE_ideas = {
+	start = { 
+		infantry_cost = -0.15
+		trade_steering = 0.15
+	}
+	
+	bonus = {
+		land_forcelimit_modifier = 0.2
+	}
+	
+	trigger = {
+		tag = MRE
+	}
+	free = yes
+	
+	marehan_archers = {
+		infantry_power = 0.15
+		prestige = 0.5
+	}
+	marehan_commanders = {
+		mil_advisor_cost = -0.2
+		leader_land_fire = 1
+		free_leader_pool = 1
+	}
+	marehan_corsairs = {
+		global_ship_trade_power = 0.20
+		light_ship_power = 0.1
+	}
+	marehan_campaigns = {
+		army_tradition = 1
+		land_morale = 0.1
+	}
+	marehan_conscripts = {
+		possible_condottieri = 2
+		global_manpower_modifier = 0.1
+		army_tradition_decay = -0.01
+	}
+	marehan_sunni = {
+		tolerance_own = 1
+		local_missionary_strength = 0.01
+	}
+	marehan_indian_trade = {
+		trade_efficiency = 0.10
+	}
+}
+
+
+### India
+
+#Kalpi
+
+KLP_ideas = {
+	start = { 
+		land_forcelimit_modifier = 0.15
+		technology_cost = -0.06
+	}
+	
+	bonus = {
+		development_cost = -0.15
+		manpower_recovery_speed = 0.15
+	}
+	
+	trigger = {
+		tag = KLP
+	}
+	free = yes
+	
+	fierce_freedom_fighters = {
+		land_morale = 0.15
+		global_manpower_modifier = 0.15
+		liberty_desire = 30
+	}
+	stand_the_test_of_time = {
+		fort_maintenance_modifier = -0.3
+		defensiveness = 0.15
+	}
+	local_mint = {
+		inflation_reduction = 0.15
+		global_tax_modifier = 0.15
+	}
+	steadfast_muslims = {
+		tolerance_own = 3
+	}
+	three_sun_temples = {
+		prestige = 0.9
+		advisor_pool = 1
+		advisor_cost = -0.15
+	}
+	authority_in_central_india = {
+		diplomatic_reputation = 1.5
+		governing_capacity_modifier = 0.15
+		governing_cost = -0.15
+	}
+	land_of_three_rivers = {
+		global_trade_goods_size_modifier = 0.12
+		production_efficiency = 0.12
+	}
+}
+
+
+#Patna
+
+PTT_ideas = {
+	start = { 
+		global_trade_goods_size_modifier = 0.15
+		manpower_recovery_speed = 0.25
+	}
+	
+	bonus = {
+		merchants = 2
+	}
+	
+	trigger = {
+		tag = PTT
+	}
+	free = yes
+	
+	flourishing_center_of_industry = {
+		production_efficiency = 0.15
+	}
+	indo_european_trade = {
+		trade_efficiency = 0.1
+		global_institution_spread = 0.2
+	}
+	aid_for_all = {
+		global_unrest = -2
+	}
+	indian_trade_center = {
+		global_prov_trade_power_modifier = 0.2
+	}
+	city_of_fame = {
+		prestige = 1
+	}
+	site_of_many_faiths = {
+		religious_unity = 0.25
+		tolerance_heathen = 1
+		tolerance_heretic = 1
+	}
+	unfaltering_grandeur = {
+		development_cost = -0.1
+	}
+}
+
+
+#Bastar
+
+BST_ideas = {
+	start = { 
+		land_forcelimit_modifier = 0.1
+		land_morale = 0.15
+	}
+	
+	bonus = {
+		hostile_attrition = 1
+		defensiveness = 0.2
+		leader_land_shock = 1
+	}
+	
+	trigger = {
+		tag = BST
+	}
+	free = yes
+	
+	nayaka_for_all = {
+		land_forcelimit_modifier = 0.1
+		global_manpower_modifier = 0.2
+	}
+	warrior_founding = {
+		free_land_leader_pool = 1
+		army_tradition = 1
+	}
+	deva_dynasty = {
+		legitimacy = 1
+		monarch_military_power = 1
+	}
+	defense_and_reclamation = {
+		infantry_power = 0.1
+		discipline = 0.03
+	}
+	danteshwari_temple = {
+		global_missionary_strength = 0.02
+		tolerance_own = 2
+	}
+	dandakaranya = {
+		global_unrest = -1
+		prestige = 0.5
+	}
+	control_the_indian_ocean = {
+		naval_forcelimit_modifier = 0.15
+		transport_power = 0.1
+		heavy_ship_cost = -0.15
+	}
+}
+
+### Asia
+
+CHAMPA_Ideas = {
+	start = {
+		naval_forcelimit_modifier = 0.25
+		trade_efficiency = 0.15
+	}
+	
+	bonus = {
+		merchants = 1
+	}
+	
+	trigger = {
+		tag = CHA
+	}
+	free = yes
+	
+	land_and_sea_raiders = {
+		light_ship_power = 0.15
+		privateer_efficiency = 0.2
+		shock_damage = 0.1
+	}
+	elephant_cavalry = {
+		cavalry_power = 0.15
+	}
+	sea_faring_people = {
+		global_ship_trade_power = 0.15
+		navy_tradition = 1
+	}
+	control_south_asian_trade = {
+		trade_steering = 0.1
+		ship_power_propagation = 0.1
+	}
+	south_indian_connections = {
+		global_trade_power = 0.1
+	}
+	resist_foreign_rule = {
+		defensiveness = 0.15
+	}
+	south_china_sea_dominance = {
+		global_ship_cost = -0.15
+	}
+}
+
+
+

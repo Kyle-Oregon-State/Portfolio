@@ -1,0 +1,1 @@
+Link to the mod Hardened Scales on the Steam Workshop : https://steamcommunity.com/sharedfiles/filedetails/?id=3570664662

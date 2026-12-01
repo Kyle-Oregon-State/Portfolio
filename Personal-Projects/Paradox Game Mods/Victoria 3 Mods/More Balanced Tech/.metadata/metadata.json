@@ -1,0 +1,13 @@
+{
+  "name" : "Dogs Misc Rebalance",
+	"id" : "",
+  "version" : "",
+  "supported_game_version" : "",
+  "short_description" : "Small rebalances and changes, notably merges small parts of a few different mods",
+  "tags" : [],
+  "picture" : "thumbnail.png",
+  "relationships" : [],
+  "game_custom_data" : {
+    "multiplayer_synchronized" : true
+  }
+}

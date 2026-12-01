@@ -1,0 +1,4 @@
+# Copied from Dusty's Tweaks. Thank you.
+modifier_baseline_tech_spread = {
+    country_tech_spread_mult = 0.15
+}
